@@ -1,0 +1,6 @@
+Sampling,Model,Accuracy,F1
+SMOTE,LogisticRegression,0.9226,0.0
+SMOTE,RandomForest,0.9871,0.5
+SMOTE,GradientBoosting,0.9871,0.5
+SMOTE,SVC,0.9613,0.0
+SMOTE,KNN,0.9226,0.0

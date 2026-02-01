@@ -1,0 +1,6 @@
+Sampling,Model,Accuracy,F1
+RandomOver,LogisticRegression,0.9097,0.0
+RandomOver,RandomForest,0.9871,0.0
+RandomOver,GradientBoosting,0.9935,0.6667
+RandomOver,SVC,0.9548,0.0
+RandomOver,KNN,0.9677,0.0

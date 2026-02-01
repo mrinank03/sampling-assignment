@@ -1,0 +1,6 @@
+Sampling,Model,Accuracy,F1
+SMOTEENN,LogisticRegression,0.9032,0.0
+SMOTEENN,RandomForest,0.9871,0.5
+SMOTEENN,GradientBoosting,0.9871,0.5
+SMOTEENN,SVC,0.9548,0.0
+SMOTEENN,KNN,0.9161,0.0
